@@ -1,0 +1,107 @@
+
+.container{
+display: grid;
+grid-template-columns: repeat(7,60px);
+justify-content: center;
+gap: 10px;
+margin-bottom: 30px;
+
+}
+.day{background-color:antiquewhite;
+justify-content: center;
+display: grid;
+height: 40px;
+align-items: center;
+border-radius: 10px;
+}
+
+#july-mas{display: grid;
+  justify-content: center;
+
+}
+
+.july{
+display: grid;
+height: 50px;
+align-items: center;
+justify-content: center;
+margin-bottom: 10px;
+width: 120px ;
+border-radius: 10px;
+background-color: rgba(164, 215, 215, 0.816);
+}
+.day-name{height: 50px;
+  width: 60px;align-items: center;display: grid;
+  justify-content: center;border-radius: 10px;
+background-color: rgba(179, 220, 206, 0.627);
+}
+#Aug-mas{display: grid;
+  justify-content: center;
+
+}
+.Aug{
+display: grid;
+height: 50px;
+align-items: center;
+justify-content: center;
+margin-bottom: 10px;
+width: 120px ;
+border-radius: 10px;
+background-color: rgba(164, 215, 215, 0.816);
+}
+#Sep-mas{display: grid;
+  justify-content: center;
+
+}
+.Sep{
+display: grid;
+height: 50px;
+align-items: center;
+justify-content: center;
+width: 120px ;
+margin-bottom: 10px;
+border-radius: 10px;
+background-color: rgba(164, 215, 215, 0.816);
+}
+#Oct-mas{display: grid;
+  justify-content: center;
+
+}
+.Oct{
+display: grid;
+height: 50px;
+align-items: center;
+justify-content: center;
+margin-bottom: 10px;
+width: 120px ;
+border-radius: 10px;
+background-color: rgba(164, 215, 215, 0.816);
+}
+#Nov-mas{display: grid;
+  justify-content: center;
+
+}
+.Nov{
+display: grid;
+height: 50px;
+align-items: center;
+justify-content: center;
+margin-bottom: 10px;
+width: 120px ;
+border-radius: 10px;
+background-color: rgba(164, 215, 215, 0.816);
+}
+#Dec-mas{display: grid;
+  justify-content: center;
+
+}
+.Dec{
+display: grid;
+height: 50px;
+align-items: center;
+justify-content: center;
+margin-bottom: 10px;
+width: 120px ;
+border-radius: 10px;
+background-color: rgba(164, 215, 215, 0.816);
+}
